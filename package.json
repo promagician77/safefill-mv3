@@ -8,11 +8,11 @@
     "node": ">=22.12 <23"
   },
   "scripts": {
-    "build": "node scripts/build.mjs",
+    "build": "node init && node scripts/build.mjs",
     "check": "node scripts/check-policy.mjs dist",
     "test": "node --test \"test/*.test.mjs\"",
-    "build:site": "node scripts/build-site.mjs",
-    "start": "node scripts/build.mjs && node scripts/build-site.mjs && node scripts/serve.mjs",
+    "build:site": "node init && node scripts/build-site.mjs",
+    "start": "node init && node scripts/build.mjs && node scripts/build-site.mjs && node scripts/serve.mjs",
     "e2e": "playwright test",
     "tag-message": "node scripts/tag-message.mjs",
     "verify:tag": "node scripts/verify-tag.mjs",
